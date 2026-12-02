@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #F2EFE9;
+    color: #2B0C0C;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, .font-editorial {
+    font-family: 'Cormorant Garamond', serif;
+  }
+}
+
+/* Custom smooth styling */
+::selection {
+  background-color: #2B0C0C;
+  color: #F2EFE9;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom animations and polish */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Polaroid tilt effect */
+.polaroid-tilt-1 {
+  transform: rotate(-3deg);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.polaroid-tilt-1:hover {
+  transform: rotate(0deg) scale(1.02);
+  z-index: 10;
+}
+
+.polaroid-tilt-2 {
+  transform: rotate(2deg);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.polaroid-tilt-2:hover {
+  transform: rotate(0deg) scale(1.02);
+  z-index: 10;
+}
